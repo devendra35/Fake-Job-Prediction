@@ -1,0 +1,55 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+
+venv/
+.venv/
+env/
+ENV/
+
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+
+
+
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.keras
+
+.env
+.env.*
+!.env.example
+
+.vscode/
+.idea/
+
+
+.DS_Store
+Thumbs.db
+
+
+*.log
+
+
+*.tmp
+*.temp
+*.bak
+
+
+# Python cache / testing
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+
+.streamlit/secrets.toml
